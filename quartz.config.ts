@@ -15,6 +15,14 @@ const config: QuartzConfig = {
     analytics: {
       provider: "plausible",
     },
+    comments: {
+      provider: "hyvor_talk",
+      options: {
+        websiteId: "14523",
+      },
+    },
+    locale: "en-US",
+    },
     locale: "en-US",
     baseUrl: "https://mehdiboukrif.github.io/Marius_obsidian",
     ignorePatterns: ["private", "templates", ".obsidian"],
